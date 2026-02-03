@@ -18,6 +18,7 @@ module.exports = {
         darkAccent: "#AB8BFF",
         accentText: "#A8B5DB",
         secondaryText: "#D6C7FF",
+        light: { 300: "#6C7A89" },
       },
     },
   },
